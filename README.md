@@ -1,4 +1,4 @@
-<p align="center"><img src="website/img/icon.png" width="96" alt=""></p>
+<p align="center"><img src="desktop/app/build/icon.png" width="96" alt=""></p>
 
 # WhoSees
 
@@ -63,7 +63,7 @@ The Windows build and tests run in a Windows VM over SSH. Copy `tools/local.env.
 - `desktop/app`: the app's interface (Electron, MapLibre with an offline map), also used on Android
 - `android/engine`: Rust VPN engine for Android, sharing the agent's analysis code; `android/app`: the Android shell
 - `shared/`: location, tracker and threat data builders, map fonts
-- `website/`: whosees.app
+- Website: [whosees.app](https://whosees.app) (kept separately, not part of this repository)
 
 ## Windows installer
 
